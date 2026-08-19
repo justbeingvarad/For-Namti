@@ -1,0 +1,11 @@
+# Local
+.DS_Store
+Thumbs.db
+
+# Duplicate copies of media (site uses /media)
+public/
+
+# Keep generated clutter out if we add a bundler later
+node_modules/
+.vercel/
+.netlify/
